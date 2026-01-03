@@ -1,3 +1,4 @@
-pyTelegramBotAPI
-apscheduler
+aiogram==2.25.1
+apscheduler==3.10.4
+pytz
 tzdata
