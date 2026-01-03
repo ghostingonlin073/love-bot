@@ -1,0 +1,16 @@
+from datetime import date
+
+BOT_TOKEN = "8252881730:AAGVU28eB7Li4IYR0v1hlh_BZKiMKCkDnXQ"
+
+BRIDE_ID = 8236994118
+GROOM_ID = 8262195447
+
+BRIDE_NAME = "Наталья"
+GROOM_NAME = "Илья"
+
+MEETING_DATE = date(2026, 3, 20)
+
+# ВРЕМЯ В UTC
+# 4:30 UTC = 8:30 по Самаре (UTC+4)
+SEND_HOUR = 4
+SEND_MINUTE = 30
